@@ -17,8 +17,8 @@ See my contact details further down to find out more...
 ### Quantum biology and quantum neurobiology
 
 - **Quantum in Biology, Quantum for Biology, and Biology for Quantum: Mapping the Evidence and the Road Ahead**  
-  **Role:** Third author  
-  **Status:** Accepted at Advances in Physics: X
+  **Role:** Third author
+  **Status:** [Published open-acess by Taylor & Francis (Advances in Physics: X)]([https://direct.mit.edu/isal/isal2026/volume/38](https://doi.org/10.1080/23746149.2026.2753868) 
 
 - **Quantum Biology Forum White Paper on Quantum Biology and Biomedical Applications**  
   **Role:** Collaborator  

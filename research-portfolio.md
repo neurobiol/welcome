@@ -157,38 +157,76 @@ See my contact details further down to find out more...
 
 ---
 
-## Presentations, posters, and awards
+## Conference Presentations, Invited Talks, and Scientific Engagement
 
-- **PHYS10, University of Waterloo, Feb 2026**  
-  **Type:** Poster presentation
+### 2026
 
-- **PATH, University of Waterloo, April 2026**  
-  **Type:** Poster and flash talk  
-  **Award:** Best Flash Talk Award
+#### Symposium on Neuroscience Research (SONR)
+*University of Waterloo, Canada | December 9, 2026*
 
-- **Quantum Biology Forum, Silver Spring, United States, April 2026**  
-  **Type:** Poster presentation  
-  **Award:** Graduate Dissemination Award, University of Waterloo
+- **The Brain’s Energy Puzzle** — Oral presentation (upcoming).
 
-- **QUEBS June 2026, Hungary**  
-  **Type:** Poster presentation
+#### 1st International Congress on Neuroscience and Psychotherapy – Neuroconexiones
+*Universidad Norbert Wiener, Lima, Peru | November 2026*
 
-- **QIP June 2026, Sweden**  
-  **Type:** Talk  
-  **Award:** Graduate Dissemination Award, University of Waterloo
+- **Between Physics, Chemistry, and Biology: Understanding the Human Brain** — Invited online talk, delivered in Spanish and English.
 
-- **ALIFE August 2026, Waterloo**  
-  **Type:** Talk and Poster
-  (Also co-organizer of the Special Quantum Biology Sesssion which was very well received.)
+#### The Science of Consciousness (TSC)
+*San Diego, California, USA | October 2026*
 
-- **The Science of Consciousness, San Diego Oct 2026**  
-  **Type:** Poster presentation
+- **The Changing Shape of Memory: Plasticity and Quantum-Like Dynamics** — Poster presentation.
 
-- **1st International Congress on Neuroscience and Psychotherapy – Neuroconexiones, Universidad Norbert Wiener, Lima, Perú Nov 2026**  
-  **Type:** Invited Talk (in Spanish and English)
+#### International Conference on Artificial Life (ALIFE)
+*Waterloo, Ontario, Canada | August 17–21, 2026*
 
-- **Symposium on Neuroscience Research (SONR), Waterloo 2026**
-- **Type:** Oral presentation
+- **Can Life Exist “Inside” an Atom?** — Oral presentation.
+- **Geometry, Plasticity, and Memory in Cellular Automata with Quantum-Like Hidden States** — Poster presentation.
+- **Quantum Biology and Artificial Life Special Session** — Co-organizer.
+
+#### QIP
+*Växjö, Sweden | June 9–12, 2026*
+
+- **Quantum-Like Memory Dynamics from Benchmark Models to Neurodegenerative Data** — Oral presentation.
+- **Award:** Graduate Dissemination Award, University of Waterloo.
+
+#### Quantum Effects in Biological Systems (QuEBS)
+*Budapest, Hungary | June 3–5, 2026*
+
+- **Quantum-Inspired Graph Dynamics for Adaptive Brain Function and Neurodegenerative Disorders** — Poster presentation.
+
+#### Northwell Quantum Biology Forum
+*Silver Spring, Maryland, USA | April 13–14, 2026*
+
+- **Identifying Parkinson’s Disease Signatures Using Quantum-Like Graphs** — Poster presentation.
+- **Award:** Graduate Dissemination Award, University of Waterloo.
+
+#### PATH
+*University of Waterloo, Canada | April 2026*
+
+- **Multilayer Graph-State Models of Plasticity and Adaptation in Brain-Relevant Networks** — Poster presentation and flash talk.
+- **Award:** Best Flash Talk Award.
+
+#### PHYS10
+*University of Waterloo, Canada | February 2026*
+
+- **UNLEARN: Is Plasticity Quantum?** — Poster presentation.
+
+---
+
+### Scientific Engagement at a Glance
+
+| Activity | 2026 |
+|---|---:|
+| Conferences and scientific meetings | 9 |
+| Oral presentations (including upcoming) | 3 |
+| Invited international talks | 1 |
+| Poster presentations | 6 |
+| Flash talks | 1 |
+| Conference special sessions co-organized | 1 |
+| Awards received | 3 |
+| Countries represented by events | 5 |
+
+
 
   
 ---

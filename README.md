@@ -3,7 +3,7 @@
 
 ## FOLLOW MY RESEARCH 
 
-
+[Memory-Efficient Modeling of Human Sensorimotor Learning: A Quantum-Inspired Approach](neurobiol/proposal/blob/main/README.md)
 
 
 

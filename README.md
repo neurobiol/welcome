@@ -1,11 +1,17 @@
 # welcome  
 
-
 ## FOLLOW MY RESEARCH 
 
-[Memory-Efficient Modeling of Human Sensorimotor Learning: A Quantum-Inspired Approach](https://github.com/neurobiol/proposal/blob/main/README.md)
+## The Brain’s Energy Puzzle
 
+**Symposium on Neuroscience Research (SoNR 2026)**  
+University of Waterloo | December 9, 2026
 
+- [Scientific references and research resources](SONR_2026_Brain_Energy_Puzzle_References.md)
+
+- [Presentation slides](SONR_2026_Brain_Energy_Puzzle.pdf)
+
+- [Memory-Efficient Modeling of Human Sensorimotor Learning: A Quantum-Inspired Approach](https://github.com/neurobiol/proposal/blob/main/README.md)
 
 More info about my research:
 

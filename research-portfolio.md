@@ -81,6 +81,14 @@ See my contact details further down to find out more...
 
 ### AI, cognition, and psychology
 
+- **The Brain’s Energy Puzzle: Biological Efficiency and AI-Guided Scientific Discovery**  
+  **Role:** First author and researcher  
+  **Status:** Ongoing research programme  
+  **Methods:** Computational neuroscience, reinforcement learning, Transformer training, LLM evaluation, mathematical verification, scientific benchmark development, and experimental design.  
+  **Research focus:** Investigating biological energy efficiency, information preservation, hidden mechanisms, and the ability of AI systems to generalize beyond learned knowledge and recognize insufficient evidence.  
+  **Award:** Best Oral Presentation Award, SoNR 2026, University of Waterloo.  
+  **Resources:** [Extended Research Overview](brain-energy_research-overview.md)
+
 - **Order Effects in AI-Assisted Legal Judgment: A Quantum-Like Theory of Contextual Oversight**
 **Role:** First author
  **Status:** In progress  
@@ -95,6 +103,13 @@ See my contact details further down to find out more...
   **Role:** Author  
   **Status:** Course paper completed and submitted  
   **Context:** Course enrolled: *Special Topics in Cognition and Perception (AI Methods for Psych Science)*. The project report received 88.33/100.
+
+- **Comparative LLM Evaluation and AI Psychology**  
+  **Role:** Researcher  
+  **Status:** Graduate coursework completed; further research ongoing  
+  **Context:** PSYCH 650, University of Waterloo  
+  **Research focus:** Cross-model benchmarking, self-presentation, prompt sensitivity, scientific decision-making, multimodal reasoning, and AI respondent detection.  
+  **Selected results:** Comparative sentiment annotation of 10,000 text samples using ChatGPT and Gemini, achieving 88.89% inter-model agreement and Cohen’s kappa of 0.739.
 
 ---
 
@@ -164,7 +179,9 @@ See my contact details further down to find out more...
 #### Symposium on Neuroscience Research (SONR)
 *University of Waterloo, Canada | December 9, 2026*
 
-- **The Brain’s Energy Puzzle** — Oral presentation (upcoming).
+- **The Brain’s Energy Puzzle** — Oral presentation.
+- **Award:** Best Oral Talk Award.
+- **Resources:** [Extended Research Overview](brain-energy_research-overview.md) | [Scientific References](SONR_2026_Brain_Energy_Puzzle_References.md) | [FAQ](brain-energy_faq.md)
 
 #### 1st International Congress on Neuroscience and Psychotherapy – Neuroconexiones
 *Universidad Norbert Wiener, Lima, Peru | November 2026*
@@ -280,4 +297,4 @@ Repository: [Phase and Coupling Geometry of Brain States](https://github.com/neu
 
 For questions or collaboration inquiries, please contact me at [yhgoolam@uwaterloo.ca](mailto:yhgoolam@uwaterloo.ca).
 
-Last updated: November 20, 2026.
+Last updated: December 10, 2026.

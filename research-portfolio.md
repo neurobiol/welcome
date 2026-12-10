@@ -1,6 +1,6 @@
 # Research Portfolio
 
-[Interactive Research Portfolio under construction here - contents to be synchronized soon](https://neurobiol.github.io/research-portfolio/)
+[Interactive Research Portfolio under construction at this link - contents to be synchronized soon](https://neurobiol.github.io/research-portfolio/)
 
 My research brings together artificial intelligence, mathematics, physics and biology to investigate how intelligent systems learn, adapt, make decisions and discover unfamiliar mechanisms. I am particularly interested in scientific discovery under incomplete information: how to distinguish competing explanations, recognize the limits of available evidence and select experiments that reduce uncertainty.
 

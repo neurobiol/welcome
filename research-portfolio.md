@@ -1,8 +1,6 @@
 # Research Portfolio
 
-New interactive website:
-
-[Explore my Research Portfolio](https://neurobiol.github.io/research-portfolio/)
+[Explore my new interactive Research Portfolio here](https://neurobiol.github.io/research-portfolio/)
 
 ## Old portfolio
 

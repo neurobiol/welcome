@@ -1,5 +1,11 @@
 # Research Portfolio
 
+New interactive website:
+
+[Explore my Research Portfolio](https://neurobiol.github.io/research-portfolio/)
+
+## Old portfolio
+
 My research brings together artificial intelligence, mathematics, physics and biology to investigate how intelligent systems learn, adapt, make decisions and discover unfamiliar mechanisms. I am particularly interested in scientific discovery under incomplete information: how to distinguish competing explanations, recognize the limits of available evidence and select experiments that reduce uncertainty.
 
 I develop computational models, simulation-based learning environments and reproducible benchmarks using reinforcement learning, Transformer training and evaluation, mathematical optimization and numerical verification. Across these projects, I compare learned approaches with classical, Bayesian and exact mathematical baselines to understand both their capabilities and their limitations.

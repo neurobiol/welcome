@@ -1,14 +1,82 @@
 # Research Portfolio
 
-This page provides a public overview of my current and recent research activities across quantum biology, quantum neurobiology, memory and plasticity, artificial life, transcriptomics, quantum sensing, and AI and cognition.
+My research brings together artificial intelligence, mathematics, physics and biology to investigate how intelligent systems learn, adapt, make decisions and discover unfamiliar mechanisms. I am particularly interested in scientific discovery under incomplete information: how to distinguish competing explanations, recognize the limits of available evidence and select experiments that reduce uncertainty.
 
-My current Master of Science thesis focuses on understanding brain activity at rest and during movement through computational comparisons of quantum-like and classical brain network models. The other items below are related research, training, collaboration, dissemination, teaching, mentoring, and service activities. 
+I develop computational models, simulation-based learning environments and reproducible benchmarks using reinforcement learning, Transformer training and evaluation, mathematical optimization and numerical verification. Across these projects, I compare learned approaches with classical, Bayesian and exact mathematical baselines to understand both their capabilities and their limitations.
+
+My wider research includes quantum biology, computational neuroscience, memory and plasticity, artificial life, transcriptomics, quantum sensing, and AI and cognition. This portfolio brings together independent research, collaborative publications, professional AI evaluation, graduate research, scientific dissemination, teaching and mentoring.
+
+# There is always more... 
 
 ---
 
-# THERE IS ALWAYS MORE...
+## Contents
 
-See my contact details further down to find out more...
+- [AI, intelligent inference, and scientific discovery](#ai-intelligent-inference-and-scientific-discovery)
+- [Manuscripts, preprints, and collaborative research](#manuscripts-preprints-and-collaborative-research)
+- [Funding and proposal activities](#funding-and-proposal-activities)
+- [Teaching, mentoring, and service](#teaching-mentoring-and-service)
+- [Conference presentations, invited talks, and scientific engagement](#conference-presentations-invited-talks-and-scientific-engagement)
+- [Graduate research](#graduate-research)
+- [Contact](#contact)
+
+---
+
+## AI, intelligent inference, and scientific discovery
+
+### Scientific inference and learning environments
+
+- **The Brain’s Energy Puzzle: Biological Efficiency and AI-Guided Scientific Discovery**  
+  **Role:** First author and researcher  
+  **Status:** Ongoing research programme  
+  **Methods:** Computational neuroscience, reinforcement learning, Transformer training, LLM evaluation, mathematical verification, scientific benchmark development, and experimental design.  
+  **Research focus:** Investigating biological energy efficiency, information preservation, hidden mechanisms, and the ability of AI systems to generalize beyond learned knowledge and recognize insufficient evidence.  
+  **Award:** Best Oral Talk Award, SoNR 2026, University of Waterloo.  
+  **Selected results:** In a synthetic experiment-selection benchmark, reinforcement learning achieved 93.60% identification accuracy versus 79.57% for random selection and 94.07% for Bayesian selection. A small Transformer failed to recover unfamiliar higher-order laws, while exact symbolic inference recovered 100% when complete observations uniquely determined the answer. These are computational results, not evidence of new biological mechanisms.  
+  **Ongoing work:** Cross-model LLM evaluation.  
+  **Resources:** [Extended Research Overview](brain-energy_research-overview.md)
+
+- **Intelligent Inference in Open Quantum Systems: Reinforcement Learning and Scientific Discovery**  
+  **Status:** Ongoing research  
+  **Methods:** Self-avoiding open quantum walks (SAOQW), JAX simulation, PyTorch RL, Bayesian inference, exact dynamic programming and numerical verification.  
+  **Research focus:** Sequential experiment selection and inference under partial observability, resource constraints and history-dependent dynamics.  
+  **Selected results:** Trained five policies across approximately 594,000 simulated episodes and verified the JAX simulator against an independent NumPy implementation through 1,344 numerical comparisons. On a small benchmark, a learned policy achieved 73.05% success against an exact optimum of 73.08%; more complex benchmarks exposed limitations relative to Bayesian strategies.
+
+- **The Decision-Maker: Adaptive Intelligence, Machine Learning and Biological Computing**  
+  **Status:** Ongoing research  
+  **Methods:** History-dependent open-system models, JAX automatic differentiation, fitted Q-learning and exact planning.  
+  **Research focus:** Identifiability of competing mechanisms, adaptive decision-making and environmental memory.  
+  **Selected results:** Conducted 60 parameter optimizations across four model families and trained fitted Q-learning agents on 270,000 simulated transitions across three seeds.
+
+- **Fundamental Limits of Artificial Intelligence and Physical Computation**  
+  **Status:** Research completed; manuscript submitted to Physical Review E  
+  **Collaboration:** University of British Columbia, Canada  
+  **Research focus:** Algorithmic undecidability, Gödel incompleteness, formal verification, and the potential dependence of general intelligence on its physical substrate.  
+  **AI relevance:** Investigates the distinction between solving verifiable individual problems and deciding entire undecidable problem families, with implications for AI-assisted mathematical discovery, automated reasoning, and the theoretical limits of computational intelligence.  
+  **Future directions:** AI-guided experimental design, constructive mimicry, and investigation of the conditional hardware requirements of artificial general intelligence.  
+
+### LLM evaluation and benchmark development
+
+- **Comparative LLM Evaluation and AI Psychology**  
+  **Role:** Graduate student  
+  **Status:** Graduate coursework completed  
+  **Context:** PSYCH 650, University of Waterloo  
+  **Research focus:** Cross-model benchmarking, self-presentation, prompt sensitivity, scientific decision-making, multimodal reasoning, and AI respondent detection.  
+  **Selected results:** Comparative sentiment annotation of 10,000 text samples using ChatGPT and Gemini, with 88.89% inter-model agreement and Cohen’s kappa of 0.739 (agreement, not accuracy against human ground truth).
+
+- **Expert Scientific AI Evaluation and Terminal-Bench Task Development | Scale AI**  
+  **Role:** Independent contractor  
+  **Period:** August–October 2026  
+  **Activities:** Designed challenging scientific research tasks, particularly in advanced physics, supplied verified reference solutions, and assessed model reasoning errors for supervised training data and LLM evaluation.  
+  **Benchmark development:** Designed scientific research tasks with verifiable outcomes in a terminal-based evaluation environment, intended for contribution to Terminal-Bench. 
+
+### Applied language models
+
+- **Legal AI: Transformer Fine-Tuning, RAG and Multilingual Document Intelligence**  
+  **Period:** June–July 2025 (development and training); December 2026 (retrospective evaluation)  
+  **Methods:** PyTorch, Hugging Face Transformers, retrieval-augmented generation (RAG), semantic search and named-entity recognition.  
+  **Research focus:** Legal research, multilingual document analysis and information extraction.  
+  **Selected results:** Fine-tuned a 110-million-parameter CamemBERT model on 10,000 French WikiANN training samples. Evaluation of the original trained model on 10,000 held-out samples yielded 87.93% entity-level F1 and 93.84% word-level accuracy.
 
 ---
 
@@ -17,8 +85,8 @@ See my contact details further down to find out more...
 ### Quantum biology and quantum neurobiology
 
 - **Quantum in Biology, Quantum for Biology, and Biology for Quantum: Mapping the Evidence and the Road Ahead**  
-  **Role:** Third author
-  **Status:** [Published open-acess by Taylor & Francis (Advances in Physics: X)]([https://direct.mit.edu/isal/isal2026/volume/38](https://doi.org/10.1080/23746149.2026.2753868) 
+  **Role:** Third author  
+  **Status:** [Published open-access by Taylor & Francis (Advances in Physics: X)](https://doi.org/10.1080/23746149.2026.2753868)
 
 - **Quantum Biology Forum White Paper on Quantum Biology and Biomedical Applications**  
   **Role:** Collaborator  
@@ -43,29 +111,29 @@ See my contact details further down to find out more...
 
 - **How Topology Shapes Synchrony in Directed Signed Memristive FitzHugh-Nagumo Networks**  
   **Role:** Second author  
-  **Status:** [Published open-acess by MIT Press](https://direct.mit.edu/isal/isal2026/volume/38)
+  **Status:** [Published open-access by MIT Press](https://direct.mit.edu/isal/isal2026/volume/38)
 
 - **Can Life Exist “Inside” an Atom?**  
   **Role:** First author  
-  **Status:** [Published open-acess by MIT Press](https://direct.mit.edu/isal/isal2026/volume/38)
+  **Status:** [Published open-access by MIT Press](https://direct.mit.edu/isal/isal2026/volume/38)
 
-- **Threshold observability of weakly coupled dynamics: convex log-space geometry, nonlinear amplification and multichannel detection**
-  **Role:** First author
-  **Status:** Manuscript is ready.
-  **Note:** This is an extension work of the paper above.   
-  
+- **Threshold observability of weakly coupled dynamics: convex log-space geometry, nonlinear amplification and multichannel detection**  
+  **Role:** First author  
+  **Status:** Manuscript completed  
+  **Note:** Extends the preceding study, *Can Life Exist “Inside” an Atom?*
 
 - **Geometry, Plasticity, and Memory in Cellular Automata with Quantum-Like Hidden States**  
   **Role:** Author  
-  **Status:** Course paper completed and submitted; work presented as a poster at the ALIFE 2026 conference. Now under review at Complex systems.  
+  **Status:** Course paper completed and submitted; presented as a poster at ALIFE 2026. Manuscript under review at *Complex Systems*.  
   **Context:** The course, *Artificial Life: Biology and Computation*, was audited. The project report received 96/100.
 
 ### Quantum foundations and biological modeling
 
-- **Gödel-Turing Noncomputability in Finite Quantum Measurement: A Conditional Framework for Microtubule-Like Realization**  
+- **Can Biology Realize Quantum Undecidability?**  
   **Role:** Author and collaborator  
-  **Status:** Manuscript ready for submission  
-  **Collaboration:** University of British Columbia, Canada
+  **Status:** Manuscript submitted to *Physical Review E*  
+  **Collaboration:** University of British Columbia, Canada  
+  **Research focus:** Quantum measurement undecidability, Gödel incompleteness, biological realizability, robustness to noise, experimental falsifiability, and implications for artificial intelligence.
 
 - **From Biological Networks to Quantum-Like Graphs: Directionality, Dynamics, and Probabilistic Structure**  
   **Role:** Author  
@@ -75,24 +143,15 @@ See my contact details further down to find out more...
 
 - **A Delayed Pulsed-Field Transcriptomic Program Emerges from Six-Condition RNA-seq Analysis**  
   **Role:** Collaborator  
-  **Status:** Phase 1 completed as a BIOL 614 course project in collaboration with Wilfrid Laurier University
-
-  [Skills acquired from bioinformatics projects](bioinformatics.md)
+  **Status:** Phase 1 completed as a BIOL 614 course project in collaboration with Wilfrid Laurier University  
+  **Resources:** [Skills acquired from bioinformatics projects](bioinformatics.md)
 
 ### AI, cognition, and psychology
 
-- **The Brain’s Energy Puzzle: Biological Efficiency and AI-Guided Scientific Discovery**  
-  **Role:** First author and researcher  
-  **Status:** Ongoing research programme  
-  **Methods:** Computational neuroscience, reinforcement learning, Transformer training, LLM evaluation, mathematical verification, scientific benchmark development, and experimental design.  
-  **Research focus:** Investigating biological energy efficiency, information preservation, hidden mechanisms, and the ability of AI systems to generalize beyond learned knowledge and recognize insufficient evidence.  
-  **Award:** Best Oral Presentation Award, SoNR 2026, University of Waterloo.  
-  **Resources:** [Extended Research Overview](brain-energy_research-overview.md)
-
-- **Order Effects in AI-Assisted Legal Judgment: A Quantum-Like Theory of Contextual Oversight**
-**Role:** First author
- **Status:** In progress  
- **Collaboration:** Jagiellonian University in Kraków, Poland
+- **Order Effects in AI-Assisted Legal Judgment: A Quantum-Like Theory of Contextual Oversight**  
+  **Role:** First author  
+  **Status:** In progress  
+  **Collaboration:** Jagiellonian University in Kraków, Poland
 
 - **Smarter in Which Sense? A Diagnostic Framework for AI-Human Intelligence Claims**  
   **Role:** First author  
@@ -102,20 +161,13 @@ See my contact details further down to find out more...
 - **Memory Fallibility, AI Uncertainty, and Intellectual Humility: A Pilot Study**  
   **Role:** Author  
   **Status:** Course paper completed and submitted  
-  **Context:** Course enrolled: *Special Topics in Cognition and Perception (AI Methods for Psych Science)*. The project report received 88.33/100.
-
-- **Comparative LLM Evaluation and AI Psychology**  
-  **Role:** Researcher  
-  **Status:** Graduate coursework completed; further research ongoing  
-  **Context:** PSYCH 650, University of Waterloo  
-  **Research focus:** Cross-model benchmarking, self-presentation, prompt sensitivity, scientific decision-making, multimodal reasoning, and AI respondent detection.  
-  **Selected results:** Comparative sentiment annotation of 10,000 text samples using ChatGPT and Gemini, achieving 88.89% inter-model agreement and Cohen’s kappa of 0.739.
+  **Context:** *Special Topics in Cognition and Perception (AI Methods for Psych Science)*. The project report received 88.33/100.
 
 ---
 
 ## Funding and proposal activities
 
-- **Trans-Atlantic Platform (T-AP) 2026: Preparing for Tomorrow**
+- **Trans-Atlantic Platform (T-AP) 2026: Preparing for Tomorrow**  
   **Project:** Q-ORDER (Quantum-like Order-Robust Decision Evaluation for Rights)  
   **Role:** Main project coordinator and research team member; contributed to proposal development and the quantum-like computational modeling component.  
   **Status:** Full proposal submitted in October 2026; funding decision pending. International research collaboration involving Canada, Poland, and South Africa.
@@ -126,9 +178,7 @@ See my contact details further down to find out more...
 
 - **Bergel funding application (April 2026)**  
   **Role:** Applicant  
-  **Status:** Shortlisted for two interviews among 15 shortlisted applicants from approximately 650 worldwide; not selected among the three awardees. A possible advisory committee role was proposed.
-
-  
+  **Status:** Selected for two interviews as one of 15 shortlisted applicants from approximately 650 worldwide; not selected among the three awardees. A possible advisory committee role was proposed.
 
 ---
 
@@ -155,15 +205,15 @@ See my contact details further down to find out more...
 
 - **Remote mentoring of an undergraduate student at Toronto Metropolitan University, Department of Chemistry and Biology**  
   **Role:** Mentor  
-  **Topic:** Academic article on Parkinson's disease
+  **Topic:** Academic article on Parkinson's disease  
   **Term:** Spring 2026
 
-  - **Remote mentoring of undergraduate students (3 active groups)**  
+- **Remote mentoring of undergraduate students (3 active groups)**  
   **Role:** Mentor  
-  **Topic:** Academic articles on several topics
+  **Topic:** Academic articles on several topics  
   **Term:** Fall 2026
 
-### Editorial, mentoring, and peer-review service
+### Editorial and peer-review service
 
 - **[Undergraduate Research in Natural and Clinical Science and Technology (URNCST) Journal](https://urncst.com/)**  
   **Role:** Associate Editor  
@@ -172,11 +222,11 @@ See my contact details further down to find out more...
 
 ---
 
-## Conference Presentations, Invited Talks, and Scientific Engagement
+## Conference presentations, invited talks, and scientific engagement
 
 ### 2026
 
-#### Symposium on Neuroscience Research (SONR)
+#### Symposium on Neuroscience Research (SoNR)
 *University of Waterloo, Canada | December 9, 2026*
 
 - **The Brain’s Energy Puzzle** — Oral presentation.
@@ -200,7 +250,7 @@ See my contact details further down to find out more...
 - **Geometry, Plasticity, and Memory in Cellular Automata with Quantum-Like Hidden States** — Poster presentation.
 - **Quantum Biology and Artificial Life Special Session** — Co-organizer.
 
-#### QIP
+#### Quantum Information and Probability: from Foundations to Engineering (QIP26)
 *Växjö, Sweden | June 9–12, 2026*
 
 - **Quantum-Like Memory Dynamics from Benchmark Models to Neurodegenerative Data** — Oral presentation.
@@ -217,7 +267,7 @@ See my contact details further down to find out more...
 - **Identifying Parkinson’s Disease Signatures Using Quantum-Like Graphs** — Poster presentation.
 - **Award:** Graduate Dissemination Award, University of Waterloo.
 
-#### PATH
+#### Pursuits in Applied and Theoretical Science (PATh) Symposium 2026
 *University of Waterloo, Canada | April 2026*
 
 - **Multilayer Graph-State Models of Plasticity and Adaptation in Brain-Relevant Networks** — Poster presentation and flash talk.
@@ -228,32 +278,30 @@ See my contact details further down to find out more...
 
 - **UNLEARN: Is Plasticity Quantum?** — Poster presentation.
 
----
-
-### Scientific Engagement at a Glance
+### Scientific engagement at a glance
 
 | Activity | 2026 |
 |---|---:|
 | Conferences and scientific meetings | 9 |
-| Oral presentations (including upcoming) | 3 |
+| Oral presentations | 3 |
 | Invited international talks | 1 |
 | Poster presentations | 6 |
 | Flash talks | 1 |
 | Conference special sessions co-organized | 1 |
-| Awards received | 3 |
+| Award entries listed above | 4 |
 | Countries represented by events | 5 |
 
-
-
-  
 ---
 
-## Current thesis focus (October - December 2026)
+## Graduate research
 
 ### Understanding Brain Activity at Rest and During Movement
+
 *A Computational Study Using Quantum-Like and Classical Brain Network Models*
 
-This thesis investigates whether models of resting brain activity can help explain and estimate how different brain regions respond during movement. It uses resting-state and motor-task functional MRI (fMRI) recordings from the Human Connectome Project, together with anatomical brain connectivity, to study relationships between spontaneous brain activity and movement-related responses.
+**Period:** October–December 2026
+
+This proposal investigates whether models of resting brain activity can help explain and estimate how different brain regions respond during movement. It uses resting-state and motor-task functional MRI (fMRI) recordings from the Human Connectome Project, together with anatomical brain connectivity, to study relationships between spontaneous brain activity and movement-related responses.
 
 The study compares four computational brain-network models: two networks of coupled Stuart–Landau oscillators with 80% and 20% of their local connections retained, a simpler single-oscillator model, and a linear stochastic model. The 80%-retained network follows a recent quantum-like (QL) modelling approach in which the spectral structure of interacting classical oscillators motivates the QL interpretation.
 
@@ -267,16 +315,13 @@ The study also examines whether the models capture differences between left- and
 
 The term *quantum-like* refers to mathematical properties of the oscillator networks, not evidence of microscopic quantum processes in the brain. By comparing quantum-like-motivated and classical models under the same evaluation framework, the thesis aims to clarify whether the additional network structure provides a measurable advantage in understanding brain activity at rest and during movement.
 
-**Current status:** MSc research proposal developed. The planned work includes HCP data preparation, model implementation, independent resting-state evaluation, motor-response estimation, and reproducible computational analysis.
-
-
----
-
-## Previous thesis focus (August-September 2026)
+**Status:** MSc research proposal developed. The proposed work includes HCP data preparation, model implementation, independent resting-state evaluation, motor-response estimation, and reproducible computational analysis.
 
 ### Phase and Coupling Geometry of Brain States
 
-This thesis asks whether relationships among neural signals carry information about experimentally defined brain states beyond local signal power. It studies two domains:
+**Period:** August–September 2026
+
+This proposal asks whether relationships among neural signals carry information about experimentally defined brain states beyond local signal power. It studies two domains:
 
 - working-memory conditions in public electroencephalography datasets; and
 - consciousness-related conditions involving responsiveness under propofol and reported visual awareness.
@@ -285,16 +330,14 @@ The analysis first tests the biological question: whether phase or power-normali
 
 The electrophysiological signals remain classical. The term *quantum-like* refers only to the operator representation and geometry used to analyze them. Classical and quantum-like methods receive the same matrix information and held-out data so that any practical advantage can be tested fairly.
 
-The mathematical specification, synthetic controls, and first propofol analysis are complete. The next core steps are the participant-held-out working-memory benchmark, an independent working-memory replication, and an independent propofol replication.
+**Status:** Mathematical specification, synthetic controls, and first propofol analysis completed. Proposed next steps include the participant-held-out working-memory benchmark, an independent working-memory replication, and an independent propofol replication.
 
-Repository: [Phase and Coupling Geometry of Brain States](https://github.com/neurobiol/brain-states)
-
-
+**Repository:** [Phase and Coupling Geometry of Brain States](https://github.com/neurobiol/brain-states)
 
 ---
 
 ## Contact
 
-For questions or collaboration inquiries, please contact me at [yhgoolam@uwaterloo.ca](mailto:yhgoolam@uwaterloo.ca).
+For questions about ongoing projects or potential research collaborations, please contact me at [yhgoolam@uwaterloo.ca](mailto:yhgoolam@uwaterloo.ca).
 
 Last updated: December 10, 2026.

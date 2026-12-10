@@ -13,6 +13,8 @@ University of Waterloo | December 9, 2026
 
 - [Frequently Asked Questions — The Brain’s Energy Puzzle](brain-energy_faq.md)
 
+- [The Brain’s Energy Puzzle — Extended Research Overview](brain-energy_research-overview.md): A detailed overview of the scientific findings, computational simulations, reinforcement learning, Transformer training, LLM evaluation, limitations and future research directions associated with the award-winning oral presentation at SoNR 2026, University of Waterloo.
+
 - [Memory-Efficient Modeling of Human Sensorimotor Learning: A Quantum-Inspired Approach](https://github.com/neurobiol/proposal/blob/main/README.md)
 
 More info about my research:
